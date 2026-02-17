@@ -3,14 +3,12 @@
 
 An AI-powered mini analytics platform that evaluates student exam attempts, computes a **Student Quality Index (SQI)**, and generates a personalized performance summary using a prompt-driven workflow.
 
---------------
 
 ## Project Overview
 This project simulates a learning analytics engine.
 Structured exam attempt data --> Diagnostic Agent computes analytics (SQI) --> Summary Customizer Agent converts the analytics into human-readable insights and recommendations.
 This demonstrates a mini agentic workflow built with the MERN stack.
 
----------------------
 
 ## Key Features
 - Simple session-based login (localStorage)
@@ -22,7 +20,6 @@ This demonstrates a mini agentic workflow built with the MERN stack.
 - Prompt-based summary generation
 - Full-stack React + Node.js architecture
 
---------------------
 
 ## Tech Stack
 
@@ -40,7 +37,6 @@ This demonstrates a mini agentic workflow built with the MERN stack.
 - Custom SQI scoring algorithm
 - Prompt-driven summary generator
 
-----------------------
 
 ## Login
 This project uses a demo session login.
@@ -48,7 +44,6 @@ Click login --> session stored in localStorage --> Admin dashboard opens.
 
 (No database required.)
 
-------------------
 
 ## How to Use
 
@@ -93,8 +88,7 @@ Click Generate Result to receive:
 - SQI score
 - AI-generated performance summary
 
------------------------------
 
-## Live Demo Vidio
+## Demo Vidio
 
-![alt text](/frontend/public/Screen%20Recording%202026-02-18%20023117.mp4)
+[![Watch the demo](https://img.youtube.com/vi/_1LSag-2HBA/0.jpg)](https://youtu.be/_1LSag-2HBA)
