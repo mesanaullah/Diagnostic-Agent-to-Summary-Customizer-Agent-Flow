@@ -23,7 +23,6 @@ const Home = () => {
                 <>
                     <Navbar onLogout={handleLogout} />
                     <Admin />
-                    {/* <button onClick={handleLogout}>Logout</button> */}
                 </>
             ) : (
                 <Login onLogin={handleLoginSuccess} />
